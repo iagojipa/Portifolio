@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iago Medeiros | Portfólio</title>
+  <meta name="description" content="Portfólio de Iago Xavier de Medeiros, estudante de Ciência da Computação com interesse em cibersegurança e dados.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&amp;family=IBM+Plex+Sans:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">iago<span>@</span>portfolio</a>
+    <nav aria-label="Navegação principal">
+      <ul>
+        <li><a href="index.html" aria-current="page">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="estudos.html">Estudos</a></li>
+        <li><a class="btn" href="https://github.com/iagojipa" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a class="btn" href="https://www.linkedin.com/in/iagoxmedeiros" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><button class="btn" id="theme-toggle" type="button" aria-pressed="false">Tema claro</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="titulo-inicio">
+      <h1 id="titulo-inicio" class="sr-only">Iago Xavier de Medeiros</h1>
+      <img class="banner" src="banner.gif" alt="Animação de código se transformando no nome Iago Xavier de Medeiros" width="840" height="200">
+
+      <div class="hero">
+        <figure class="photo-frame">
+          <div class="terminal-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span> foto.jpg</div>
+          <div class="photo-screen">
+            <img src="foto.jpg" alt="Iago, de óculos escuros e jaqueta escura, em frente a um palácio de telhado dourado" width="720" height="960">
+          </div>
+        </figure>
+        <div>
+          <div class="terminal">
+            <div class="terminal-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span> sessão: iago</div>
+            <pre class="terminal-body" id="terminal-text" aria-label="Resumo sobre Iago"></pre>
+          </div>
+          <p class="roles"><span class="prompt">$</span> foco --atual <strong id="roles-text">cibersegurança</strong><span class="cursor" aria-hidden="true"></span></p>
+        </div>
+      </div>
+
+      <p class="intro">
+        Sou estudante do 1º período de Ciência da Computação. Quero trabalhar com cibersegurança e dados e, quem sabe um dia, aplicar tudo isso dentro de uma equipe de Fórmula 1.
+        <a href="sobre.html">Conheça minha história</a>.
+      </p>
+    </section>
+
+    <section aria-labelledby="titulo-interesses">
+      <h2 id="titulo-interesses">Interesses profissionais</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Cibersegurança</h3>
+          <p>Entender como os sistemas funcionam para aprender como protegê-los.</p>
+        </article>
+        <article class="card">
+          <h3>Dados</h3>
+          <p>Organizar e analisar informação para apoiar boas decisões.</p>
+        </article>
+        <article class="card">
+          <h3>Tecnologia no esporte</h3>
+          <p>Usar tecnologia e dados onde cada detalhe conta, como na Fórmula 1.</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="titulo-contato">
+      <h2 id="titulo-contato">Contato</h2>
+      <p>
+        E-mail: <a href="mailto:iagoxmedeiros@gmail.com">iagoxmedeiros@gmail.com</a><br>
+        LinkedIn: <a href="https://www.linkedin.com/in/iagoxmedeiros">linkedin.com/in/iagoxmedeiros</a><br>
+        GitHub: <a href="https://github.com/iagojipa">github.com/iagojipa</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Iago Xavier de Medeiros</p>
+  </footer>
+</body>
+</html>

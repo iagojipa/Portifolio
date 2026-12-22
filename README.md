@@ -17,7 +17,7 @@ Site de portfólio de um estudante de Ciência da Computação com interesse em 
 ## Como visualizar
 
 Abra o `index.html` no navegador ou acesse o site publicado com o GitHub Pages:
-`https://iagojipa.github.io/portfolio/`
+`https://iagojipa.github.io/Portifolio/`
 
 ## Contato
 
